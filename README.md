@@ -124,3 +124,109 @@ lib/
 │
 ├── router.dart
 └── main.dart
+```
+---
+
+## 🔗 Backend API
+The Customer App communicates with the PowerPay backend through REST APIs.
+Backend repository:
+PowerPay Backend:
+```
+https://github.com/UgbeGodwinIkpe/powerpay-backend.git
+```
+
+## 💳 Payment Flow
+PowerPay uses Paystack for online payments.
+The general payment flow is:
+```
+Customer
+    │
+    ▼
+Select Bill
+    │
+    ▼
+Payment Page
+    │
+    ▼
+Initialize Payment
+    │
+    ▼
+PowerPay Backend
+    │
+    ▼
+Paystack
+    │
+    ▼
+Customer Completes Payment
+    │
+    ▼
+Payment Verification
+    │
+    ▼
+PowerPay Backend
+    │
+    ▼
+Update Payment & Bill
+    │
+    ▼
+Payment Success
+    │
+    ▼
+Digital Receipt
+```
+## ⚙️ Getting Started
+### Prerequisites
+Make sure you have the following installed:
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+- Git
+- A running PowerPay backend
+Check your Flutter installation:
+flutter doctor
+
+## 📥 Installation
+### Clone the repository:
+Cloning this project is not allowed.
+
+## 🔒 Security
+The application follows security practices including:
+- Secure API communication
+- Backend-side payment verification
+- Transaction reference validation
+- No storage of sensitive payment card information
+- Environment-based configuration
+- Authentication-protected API requests
+
+## 📱 Supported Platforms
+The application is designed to support:
+- Android
+- iOS
+- Web
+
+## 🔮 Future Improvements
+Potential future improvements include:
+- Push notifications
+- Automatic bill reminders
+- Multiple electricity providers
+- Meter management
+- Electricity token purchases
+- More payment gateways
+- Improved analytics
+- Customer complaint tracking
+- Offline support
+- Biometric authentication
+
+## 👨‍💻 Development
+PowerPay is being developed as a full-stack electricity billing and payment platform.
+Related Repository
+- Customer App: Flutter
+- Backend: Node.js / Express.js / MongoDB
+
+## 📄 License
+This project is currently a private/proprietary project of Cidusface Group LTD.
+All rights reserved.
+
+## 👤 Author
+Cidusface Group LTD
+Software Engineers
