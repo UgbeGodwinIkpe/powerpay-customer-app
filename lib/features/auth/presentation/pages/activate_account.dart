@@ -91,7 +91,7 @@ class _AccountActivationPageState extends  ConsumerState<AccountActivationPage> 
                     // );
                   },
                   child: Text(
-                    "Don't know your meter details?\nContact Support",
+                    "Don't know your meter details? Contact Support",
                     style: GoogleFonts.poppins(
                       fontSize: 12,
                       fontWeight: FontWeight.w600,
@@ -197,17 +197,17 @@ class _AccountActivationPageState extends  ConsumerState<AccountActivationPage> 
                     children: [
 
                       const TextSpan(
-                        text: "Don't have an account? ",
+                        text: "Already have an account? ",
                       ),
 
                       WidgetSpan(
                         alignment: PlaceholderAlignment.middle,
                         child: GestureDetector(
                           onTap: () {
-                            context.push('/register');
+                            context.push('/login');
                           },
                           child: Text(
-                            "Activate Account",
+                            "Login",
                             style: GoogleFonts.poppins(
                               color: const Color(0xff16A34A),
                               fontWeight: FontWeight.w600,

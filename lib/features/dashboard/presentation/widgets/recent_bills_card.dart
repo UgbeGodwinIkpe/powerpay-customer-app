@@ -26,8 +26,19 @@ class RecentBillsCard extends StatelessWidget {
           color: Colors.white,
           borderRadius: BorderRadius.circular(18),
         ),
-        child: const Center(
-          child: Text("No bills available"),
+        child: Center(
+          child:Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(
+                Icons.receipt_long_outlined,
+                size: 64,
+                color: Colors.grey.shade400,
+              ),
+              SizedBox(height: 16),
+              Text("No bills available"),
+            ]
+          ) 
         ),
       );
     }
